@@ -562,7 +562,7 @@ void juego1(void) {
     #define J1_UMBRAL_MOVIMIENTO_POT 3
     #define J1_MUESTRAS_VALIDACION   8
     #define J1_MUESTRAS_LIBERACION   4
-    #define J1_TIEMPO_LED            200
+    #define J1_TIEMPO_LED            400
     #define J1_TIEMPO_ENTRE_LEDS     100
     #define J1_TIEMPO_INTRO          400
     #define J1_TIEMPO_PERDER         800
@@ -1465,9 +1465,9 @@ void juego3(void) {
                 if (salir_a_menu) break;                            \
                 lcd_comando(0xC0);                                  \
                 J3_TEXTO_LIM(&_preg[_off], 16);                     \
-                J3_DELAY_MS_EXIT(220);                              \
+                J3_DELAY_MS_EXIT(500);                              \
             }                                                       \
-            J3_DELAY_MS_EXIT(900);                                  \
+            J3_DELAY_MS_EXIT(1400);                                  \
         }                                                           \
         if (!salir_a_menu) {                                        \
             lcd_comando(0x01);                                      \
